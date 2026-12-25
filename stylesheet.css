@@ -618,9 +618,6 @@ nav .fa-xmark{
 }
 /*CSS for small screens*/
 @media screen and (max-width: 600px){
-    .video-main {
-        display: none;
-    }
     .home img{
     width: 250px;
     height: 250px;
